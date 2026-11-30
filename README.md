@@ -222,4 +222,4 @@ Dual-licensed under either:
 
 ---
 
-Crafted with care by **Rick Walker** (`xuoxod`).
+Crafted with care by **Rick Walker** (`RMediaTech`).
