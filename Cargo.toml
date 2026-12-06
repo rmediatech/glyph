@@ -2,7 +2,7 @@
 name = "glyph"
 version = "0.2.0"
 edition = "2021"
-authors = ["RMediaTech LLC <rick@rmediatech.com>"]
+authors = ["RMediaTech LLC <support@rmediatech.com>"]
 description = "Sovereign, ultra-fast emoji & symbol engine on demand for consoles, SSH sessions, and scripts"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/rmediatech/glyph"
