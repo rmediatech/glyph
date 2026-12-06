@@ -222,4 +222,4 @@ Dual-licensed under either:
 
 ---
 
-Crafted with care by **Rick Walker** (`RMediaTech`).
+Crafted with care by **RMediaTech LLC** (`RMediaTech`).
