@@ -14,7 +14,6 @@ categories = ["command-line-utilities"]
 crossterm = { version = "0.28", default-features = false, features = ["events", "windows"] }
 unicode-width = "0.2"
 sovereign-sanitize = { path = "../sovereign-sanitize" }
-sovereign-telemetry = { path = "../sovereign-telemetry" }
 
 [profile.release]
 opt-level = 3
