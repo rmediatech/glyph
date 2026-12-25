@@ -18,9 +18,9 @@ jobs:
         os: [ubuntu-latest, macos-latest, windows-latest]
     steps:
       - uses: actions/checkout@v4
-      - name: Checkout sovereign-telemetry dependency
+      - name: Checkout sovereign-sanitize dependency
         shell: bash
-        run: "[ -d ../sovereign-telemetry ] || git clone --depth 1 https://github.com/rmediatech/sovereign-telemetry.git ../sovereign-telemetry"
+        run: "[ -d ../sovereign-sanitize ] || git clone --depth 1 https://github.com/rmediatech/sovereign-sanitize.git ../sovereign-sanitize"
       - name: Install Rust
         uses: dtolnay/rust-toolchain@stable
         with:
@@ -35,9 +35,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Checkout sovereign-telemetry dependency
+      - name: Checkout sovereign-sanitize dependency
         shell: bash
-        run: "[ -d ../sovereign-telemetry ] || git clone --depth 1 https://github.com/rmediatech/sovereign-telemetry.git ../sovereign-telemetry"
+        run: "[ -d ../sovereign-sanitize ] || git clone --depth 1 https://github.com/rmediatech/sovereign-sanitize.git ../sovereign-sanitize"
       - name: Install Rust & Musl Target
         uses: dtolnay/rust-toolchain@stable
         with:
@@ -47,4 +47,4 @@ jobs:
       - name: Build Static Binary
         run: cargo build --release --target x86_64-unknown-linux-musl
       - name: Verify Binary
-        run: file target/x86_64-unknown-linux-musl/release/em
+        run: file target/x86_64-unknown-linux-musl/release/glyph
