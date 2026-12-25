@@ -223,3 +223,6 @@ Dual-licensed under either:
 ---
 
 Crafted with care by **RMediaTech LLC** (`RMediaTech`).
+
+---
+Part of the **[RMediaTech](https://rmediatech.com)** sovereign engineering ecosystem — flat-rate real-time voice & video infrastructure ([Pricing](https://rmediatech.com/#pricing)) and dedicated single-tenant servers ([Inquire](https://rmediatech.com/#dedicated-node-inquiry)).
